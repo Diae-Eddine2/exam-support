@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Besma 💙</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: linear-gradient(135deg, #eef2ff, #f8fafc);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background: white;
+      width: 90%;
+      max-width: 450px;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      text-align: center;
+      animation: fadeIn 1s ease;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      color: #1f2937;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #6b7280;
+      margin-bottom: 30px;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .calm {
+      background: #6366f1;
+      color: white;
+    }
+
+    .motivate {
+      background: #10b981;
+      color: white;
+    }
+
+    .message {
+      margin-top: 25px;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #374151;
+      min-height: 120px;
+      animation: fadeIn 0.5s ease;
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 13px;
+      color: #9ca3af;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Hey Besma 🤍</h1>
+    <div class="subtitle">
+      This page exists for one reason only:<br>
+      to remind you that you’re not alone.
+    </div>
+
+    <button class="calm" onclick="showCalmMessage()">
+      I’m overwhelmed
+    </button>
+
+    <button class="motivate" onclick="showMotivationMessage()">
+      I need motivation
+    </button>
+
+    <div class="message" id="message"></div>
+
+    <footer>
+      Built with care, just for you.
+    </footer>
+  </div>
+
+  <script>
+    const calmMessages = [
+      "Besma, if everything feels like too much right now, pause for a second. You don’t need to solve your whole life today. You only need to get through this moment — and you already are.",
+      "It’s okay if your brain feels slow, if your motivation drops, or if you feel tired of being strong. None of that takes away from who you are or how capable you’ve been.",
+      "Even if today doesn’t go exactly as planned, it doesn’t erase all the effort, discipline, and heart you’ve put into your work. One moment never defines the whole story.",
+      "Right now, more than productivity, you deserve gentleness. Drink some water. Breathe. Rest if you need to. You’re allowed to take up space and take breaks.",
+      "Someone believes in you deeply — not because of your results, but because of the person you are even on hard days."
+    ];
+
+    const motivationMessages = [
+      "Besma, you didn’t get here by accident. Every late night, every sacrifice, every moment of doubt you pushed through built the strength you’re using right now.",
+      "You are more prepared than your anxiety lets you believe. Trust the work you’ve done — even imperfect effort counts.",
+      "This is a hard phase, not a hard life. Exams end. Stress fades. But your intelligence and resilience stay.",
+      "You don’t need to be perfect. You just need to keep going a little longer — and you’ve already proven you can.",
+      "No matter the outcome, I’m proud of you. But deep down, I know you’re capable of more than you think."
+    ];
+
+    function showCalmMessage() {
+      const random = Math.floor(Math.random() * calmMessages.length);
+      document.getElementById("message").innerText = calmMessages[random];
+    }
+
+    function showMotivationMessage() {
+      const random = Math.floor(Math.random() * motivationMessages.length);
+      document.getElementById("message").innerText = motivationMessages[random];
+    }
+  </script>
+</body>
+</html>
