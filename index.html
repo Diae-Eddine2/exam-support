@@ -1,141 +1,281 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>For Besma 💙</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>For Besma</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    body {
-      margin: 0;
-      font-family: "Segoe UI", system-ui, sans-serif;
-      background: linear-gradient(135deg, #eef2ff, #f8fafc);
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap');
 
-    .container {
-      background: white;
-      width: 90%;
-      max-width: 450px;
-      padding: 35px;
-      border-radius: 20px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-      text-align: center;
-      animation: fadeIn 1s ease;
-    }
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: #e5e7eb;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
-    h1 {
-      font-size: 26px;
-      margin-bottom: 10px;
-      color: #1f2937;
-    }
+.container {
+  max-width: 900px;
+  padding: 60px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 24px;
+  box-shadow: 0 40px 100px rgba(0,0,0,0.45);
+  backdrop-filter: blur(12px);
+  animation: fadeIn 1.2s ease;
+}
 
-    .subtitle {
-      font-size: 15px;
-      color: #6b7280;
-      margin-bottom: 30px;
-    }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
-    button {
-      width: 100%;
-      padding: 14px;
-      margin: 10px 0;
-      border: none;
-      border-radius: 12px;
-      font-size: 16px;
-      cursor: pointer;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  color: #f8fafc;
+}
 
-    button:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-    }
+h1 {
+  font-size: 2.6rem;
+}
 
-    .calm {
-      background: #6366f1;
-      color: white;
-    }
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
 
-    .motivate {
-      background: #10b981;
-      color: white;
-    }
+p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: #e0e7ff;
+}
 
-    .message {
-      margin-top: 25px;
-      font-size: 16px;
-      line-height: 1.6;
-      color: #374151;
-      min-height: 120px;
-      animation: fadeIn 0.5s ease;
-    }
+.section {
+  margin-top: 55px;
+}
 
-    footer {
-      margin-top: 25px;
-      font-size: 13px;
-      color: #9ca3af;
-    }
+button {
+  margin-top: 18px;
+  padding: 14px 28px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #60a5fa, #3b82f6);
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
 
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  </style>
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(59,130,246,0.4);
+}
+
+.message {
+  margin-top: 28px;
+  padding: 25px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 18px;
+}
+
+.hidden {
+  display: none;
+}
+
+.timer {
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 25px;
+  letter-spacing: 2px;
+  color: #93c5fd;
+}
+</style>
 </head>
 
 <body>
-  <div class="container">
-    <h1>Hey Besma 🤍</h1>
-    <div class="subtitle">
-      This page exists for one reason only:<br>
-      to remind you that you’re not alone.
-    </div>
+<div class="container">
 
-    <button class="calm" onclick="showCalmMessage()">
-      I’m overwhelmed
-    </button>
+<h1>Besma,</h1>
 
-    <button class="motivate" onclick="showMotivationMessage()">
-      I need motivation
-    </button>
+<p>
+I know how intense this period feels — the kind of intensity that doesn’t shout,
+but stays quietly heavy in your chest.
+</p>
 
-    <div class="message" id="message"></div>
+<p>
+Being far from each other makes it harder.
+So this space exists so that even when distance wins,
+you still have somewhere safe to come back to.
+</p>
 
-    <footer>
-      Built with care, just for you.
-    </footer>
-  </div>
+<!-- OVERWHELMED -->
+<div class="section">
+<h2>When everything feels too much</h2>
 
-  <script>
-    const calmMessages = [
-      "Besma, if everything feels like too much right now, pause for a second. You don’t need to solve your whole life today. You only need to get through this moment — and you already are.",
-      "It’s okay if your brain feels slow, if your motivation drops, or if you feel tired of being strong. None of that takes away from who you are or how capable you’ve been.",
-      "Even if today doesn’t go exactly as planned, it doesn’t erase all the effort, discipline, and heart you’ve put into your work. One moment never defines the whole story.",
-      "Right now, more than productivity, you deserve gentleness. Drink some water. Breathe. Rest if you need to. You’re allowed to take up space and take breaks.",
-      "Someone believes in you deeply — not because of your results, but because of the person you are even on hard days."
-    ];
+<button onclick="overwhelmed()">I feel overwhelmed</button>
+<div class="message" id="overwhelmedText"></div>
+</div>
 
-    const motivationMessages = [
-      "Besma, you didn’t get here by accident. Every late night, every sacrifice, every moment of doubt you pushed through built the strength you’re using right now.",
-      "You are more prepared than your anxiety lets you believe. Trust the work you’ve done — even imperfect effort counts.",
-      "This is a hard phase, not a hard life. Exams end. Stress fades. But your intelligence and resilience stay.",
-      "You don’t need to be perfect. You just need to keep going a little longer — and you’ve already proven you can.",
-      "No matter the outcome, I’m proud of you. But deep down, I know you’re capable of more than you think."
-    ];
+<!-- MOTIVATION -->
+<div class="section">
+<h2>When you need strength</h2>
 
-    function showCalmMessage() {
-      const random = Math.floor(Math.random() * calmMessages.length);
-      document.getElementById("message").innerText = calmMessages[random];
-    }
+<button onclick="motivate()">Remind me who I am</button>
+<div class="message" id="motivationText"></div>
+</div>
 
-    function showMotivationMessage() {
-      const random = Math.floor(Math.random() * motivationMessages.length);
-      document.getElementById("message").innerText = motivationMessages[random];
-    }
-  </script>
+<!-- HIDDEN LETTER -->
+<div class="section">
+<h2>Me and you, forever — My Ftiti7</h2>
+
+<p>
+There’s a letter here waiting for you.
+
+</p>
+
+<div id="countdown" class="timer"></div>
+
+<div id="secret" class="hidden message">
+
+<p><em>For the moment you stop holding yourself together and finally let someone hold you instead.</em></p>
+
+<p>Jmania Dialiiii,</p>
+
+<p>
+If you’re reading this, it means the hardest part has passed — or at least,
+it has loosened its grip on you. I hope, even for a brief second,
+you’re allowing yourself to breathe.
+</p>
+
+<p>
+I know how heavy these days have been. Not just because of exams, or statistics — fuck statistics, honestly — but because of the quiet pressure you put on yourself. The kind that doesn’t need anyone else to exist. The kind that comes from caring deeply, from wanting to do well, from knowing what you’re capable of and refusing to give up on it.
+</p>
+
+<!-- keep pasting the rest of the letter here, each paragraph inside <p> -->
+
+<p>
+I’ve watched you struggle with numbers that refuse to make sense, with formulas that feel cold and distant from who you are — and yet, you still show up. You sit with the discomfort. You fight through the doubt. And that says more about your strength than any grade ever could.
+</p>
+
+<p>
+What people often forget is that you are not just a student preparing for exams.
+You are a writer.
+A thinker.
+Someone who understands emotions, stories, silences.
+</p>
+
+<p>
+You wrote a book. You published it.
+You turned thoughts into something real, something lasting and that alone tells me everything I need to know about the depth of your mind and the courage of your heart.
+</p>
+
+<p>
+I admire you, not just for your intelligence, but for your discipline, your resilience, and the quiet grace with which you carry pressure. Being ranked among the best, studying at ENCG Settat, pushing through moments of doubt, none of that happened by accident. You earned every step of your journey.</p>
+
+<p>
+And still, even with all of that, you are allowed to feel tired.
+You are allowed to feel overwhelmed.
+You are allowed to pause.</p>
+
+<p>
+Strength doesn’t mean never breaking, it means continuing, even gently, even imperfectly.</p>
+
+<p>
+So if today feels like a release, let it be one.
+If today feels like relief, let yourself enjoy it without guilt.
+And if today still feels heavy, know that this weight does not define you, it is just a moment passing through someone extraordinary.</p>
+
+<p>
+I’m proud of you. Truly.
+Not for surviving this week, but for being exactly who you are.
+</p>
+
+<p>
+Me and you, always — even across distance, even across difficult days.</p>
+
+<p>
+Kn7bk
+</p>
+
+<p>
+Your Ftitii77
+</p>
+
+</div>
+
+
+<script>
+const overwhelmedMessages = [
+`If your thoughts feel tangled right now, that doesn’t mean you’re failing.
+It means you’ve been trying hard for a long time.
+Statistics doesn’t define your intelligence, and struggling with it
+doesn’t erase everything you already are.`,
+
+`When everything feels heavy, pause.
+You don’t need to solve your whole future tonight.
+You only need to survive this moment — and you already know how to do that.`,
+
+`You’ve faced harder things than this exam.
+You’ve carried pressure, expectations, and exhaustion —
+and you’re still here, still trying. That matters more than you think.`
+];
+
+const motivationMessages = [
+`You didn’t come this far by chance.
+Your place at ENCG, your ranking, your journey —
+they were earned through discipline and courage.`,
+
+`You are not just a student.
+You are a writer, a thinker, someone who creates meaning.
+Exams measure knowledge — not depth.`,
+
+`Fear does not cancel preparation.
+Doubt does not erase effort.
+You are stronger than the version of you that feels tired tonight.`
+];
+
+function overwhelmed() {
+  document.getElementById("overwhelmedText").innerText =
+    overwhelmedMessages[Math.floor(Math.random() * overwhelmedMessages.length)];
+}
+
+function motivate() {
+  document.getElementById("motivationText").innerText =
+    motivationMessages[Math.floor(Math.random() * motivationMessages.length)];
+}
+
+// TIMER
+const unlockTime = new Date();
+unlockTime.setHours(15,0,0,0);
+
+const countdownEl = document.getElementById("countdown");
+const secretEl = document.getElementById("secret");
+
+function updateTimer() {
+  const now = new Date();
+  const diff = unlockTime - now;
+
+  if (diff <= 0) {
+    countdownEl.style.display = "none";
+    secretEl.classList.remove("hidden");
+    clearInterval(timer);
+    return;
+  }
+
+  const h = Math.floor(diff / (1000 * 60 * 60));
+  const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+  const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+  countdownEl.textContent = `${h}h ${m}m ${s}s`;
+}
+
+const timer = setInterval(updateTimer, 1000);
+updateTimer();
+</script>
+
 </body>
 </html>
